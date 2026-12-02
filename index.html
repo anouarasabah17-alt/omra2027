@@ -188,6 +188,8 @@ const Q = [
   {k:"source", type:"one", req:true, title:"كيفاش عرفتونا؟", opts:["فيسبوك","إنستغرام","تيك توك","واحد من العائلة أو الأصدقاء","اعتمرت معاكم قبل","مقر الوكالة"]}
 ];
 const N = Q.length;
+/* ?demo=1 : for screen recordings — never sends anything to the form */
+const DEMO = new URLSearchParams(location.search).get("demo") === "1";
 const A = {};
 let cur = 0, sending = false;
 const $ = s => document.querySelector(s);
@@ -333,7 +335,8 @@ async function submit(){
   fd.append(E.passport, A.passport || "");
   fd.append(E.source, A.source || "");
   try{
-    await fetch(FORM.action, {method:"POST", mode:"no-cors", body:fd});
+    if (DEMO) await new Promise(r => setTimeout(r, 400));
+    else await fetch(FORM.action, {method:"POST", mode:"no-cors", body:fd});
     sp.classList.remove("on");
     $("#progFill").style.width = "100%";
     show(N+1);
