@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>عمرة رمضان 2027 – أنوار الصباح</title>
+<meta name="description" content="التسجيل الأولي لعمرة رمضان 2027 – وكالة أنوار الصباح للسياحة والأسفار، الجلفة">
+<meta name="theme-color" content="#0AADC7">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="عمرة 2027">
+<meta property="og:title" content="عمرة رمضان 2027 – التسجيل الأولي">
+<meta property="og:description" content="سجّل في دقيقة، بلا ما تخلّص والو. نتصلو بيك كي تخرج الأسعار.">
+<meta property="og:image" content="icon-512.png">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" as="image" href="logo.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Lalezar&display=swap" rel="stylesheet">
+<style>
+:root{
+  --y:#FFBC14; --t:#0AADC7; --w:#FFFFFF;
+  --t-deep:#088FA5;   /* same turquoise, darker shade for text contrast */
+  --ink:#06424C;      /* turquoise-tinted ink for body text */
+  --err:#D7263D;
+  --r:22px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;min-height:100%}
+html{background:#079DB6}
+body{
+  font-family:"Cairo",system-ui,sans-serif;color:var(--ink);
+  background:var(--t);
+  background:
+    radial-gradient(circle at 105% -5%, var(--y) 0 120px, transparent 121px),
+    radial-gradient(circle at -14% 100%, var(--y) 0 110px, transparent 111px),
+    linear-gradient(160deg,#16C3DC 0%, var(--t) 55%, #079DB6 100%);
+    min-height:100dvh;display:flex;justify-content:center;
+  overflow-x:hidden;
+}
+.app{width:100%;max-width:480px;min-height:100dvh;display:flex;flex-direction:column;
+  padding:calc(10px + env(safe-area-inset-top)) 16px calc(16px + env(safe-area-inset-bottom))}
+.logo-wrap{background:var(--w);border-radius:0 0 26px 26px;margin:-10px -16px 0;padding:14px 20px 12px;
+  box-shadow:0 6px 0 var(--y);text-align:center}
+.logo-wrap img{display:block;width:100%;max-width:300px;height:auto;margin:0 auto;aspect-ratio:720/259}
+.bar{display:flex;align-items:center;gap:10px;margin:18px 0 6px;min-height:44px;visibility:hidden}
+.bar.on{visibility:visible}
+.back{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--w);color:var(--t-deep);
+  font-size:22px;font-weight:800;cursor:pointer;display:grid;place-items:center;box-shadow:0 3px 0 rgba(0,0,0,.12)}
+.back:active{transform:translateY(2px);box-shadow:none}
+.prog{flex:1;height:12px;background:rgba(255,255,255,.35);border-radius:99px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--y);border-radius:99px;transition:width .35s ease}
+.count{flex:none;color:var(--w);font-weight:700;font-size:14px;min-width:38px;text-align:center}
+
+.stage{position:relative;flex:1}
+.screen{display:none;flex-direction:column;animation:in .32s ease both}
+.screen.on{display:flex}
+.screen.back-anim{animation-name:inBack}
+@keyframes in{from{opacity:0;transform:translateX(-28px)}to{opacity:1;transform:none}}
+@keyframes inBack{from{opacity:0;transform:translateX(28px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.screen{animation:none}.prog i{transition:none}}
+
+h1,h2{font-family:"Lalezar","Cairo",sans-serif;font-weight:400;margin:0;line-height:1.45}
+h1{color:var(--w);font-size:clamp(30px,9vw,40px);text-shadow:0 3px 0 rgba(0,0,0,.12)}
+h1 .yr{color:var(--y)}
+h2{color:var(--w);font-size:clamp(25px,7.4vw,32px);margin:6px 0 4px;text-shadow:0 2px 0 rgba(0,0,0,.10)}
+.hint{color:var(--w);opacity:.95;font-size:15px;font-weight:600;margin:0 0 14px;line-height:1.7}
+.lead{color:var(--w);font-size:19px;font-weight:700;line-height:1.8;margin:12px 0 26px}
+
+.panel{background:var(--w);border-radius:var(--r);padding:22px 18px;box-shadow:0 8px 0 rgba(0,0,0,.10)}
+.hero{margin-top:22px;text-align:right}
+.hero .tag{display:inline-block;background:var(--y);color:var(--ink);font-weight:800;border-radius:99px;
+  padding:4px 16px;font-size:15px;margin-bottom:10px}
+
+input[type=text],input[type=tel]{
+  width:100%;font:700 20px/1.6 "Cairo",sans-serif;color:var(--ink);
+  padding:16px 18px;border-radius:18px;border:3px solid var(--w);background:var(--w);outline:0;
+  box-shadow:0 5px 0 rgba(0,0,0,.10);
+}
+input:focus{border-color:var(--y)}
+input.bad{border-color:var(--err)}
+input[type=tel]{direction:ltr;text-align:right;letter-spacing:1px}
+input::placeholder{color:#8FB9C0;font-weight:600;letter-spacing:0}
+.err{min-height:28px;margin:10px 2px 0;color:var(--w);font-weight:700;font-size:15px;line-height:1.6}
+.err:not(:empty){background:var(--err);border-radius:12px;padding:6px 12px}
+
+.opts{display:grid;gap:12px}
+.opts.two{grid-template-columns:1fr 1fr}
+.opt{position:relative;display:flex;align-items:center;gap:12px;width:100%;min-height:64px;
+  padding:12px 16px;border:3px solid var(--w);border-radius:20px;background:var(--w);color:var(--ink);
+  font:700 18px/1.55 "Cairo",sans-serif;text-align:right;cursor:pointer;box-shadow:0 5px 0 rgba(0,0,0,.10);
+  transition:transform .12s, background .15s, border-color .15s}
+.opt:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.10)}
+.opt .mk{flex:none;width:28px;height:28px;border-radius:50%;border:3px solid var(--t);display:grid;place-items:center;
+  font-size:16px;color:var(--ink);background:var(--w)}
+.opt.multi .mk{border-radius:9px}
+.opt.sel{background:var(--y);border-color:var(--y)}
+.opt.sel .mk{border-color:var(--ink);background:var(--ink);color:var(--y)}
+.opt.sel .mk::after{content:"✓";font-weight:800;color:var(--y)}
+.opt span.txt{flex:1;min-width:0;overflow-wrap:anywhere}
+.opts.two .opt{justify-content:center;text-align:center;font-size:22px;min-height:70px}
+.opts.two .opt .mk{display:none}
+.opts.two .opt.wide{grid-column:1/-1}
+
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:60px;margin-top:18px;
+  border:0;border-radius:20px;background:var(--y);color:var(--ink);font:800 20px/1.4 "Cairo",sans-serif;
+  cursor:pointer;box-shadow:0 6px 0 #D99B00;text-decoration:none;padding:10px 16px;text-align:center}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #D99B00}
+.btn[disabled]{opacity:.55;pointer-events:none}
+.btn.white{background:var(--w);color:var(--t-deep);box-shadow:0 6px 0 rgba(0,0,0,.15)}
+.btn.wa{background:var(--w);color:#0C7A48;box-shadow:0 6px 0 rgba(0,0,0,.15)}
+.skip{background:none;border:0;color:var(--w);font:700 16px "Cairo",sans-serif;text-decoration:underline;
+  margin:14px auto 0;padding:8px 14px;cursor:pointer}
+
+.done{text-align:center;margin-top:26px}
+.done .ok{font-size:64px;line-height:1;margin-bottom:6px}
+.done h2{font-size:clamp(34px,10vw,44px)}
+.done .lead{margin:8px 0 22px}
+.sending{display:none;color:var(--w);font-weight:700;text-align:center;margin-top:16px}
+.sending.on{display:block}
+.spin{display:inline-block;width:20px;height:20px;border:3px solid rgba(255,255,255,.4);border-top-color:var(--w);
+  border-radius:50%;animation:sp 0.8s linear infinite;vertical-align:middle;margin-inline-start:8px}
+@keyframes sp{to{transform:rotate(360deg)}}
+.foot{color:var(--w);text-shadow:0 1px 2px rgba(0,0,0,.25);padding-inline-end:80px;text-align:center;font-size:13px;margin-top:auto;padding-top:22px}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="logo-wrap">
+    <picture>
+      <source srcset="logo.webp" type="image/webp">
+      <img src="logo.png" alt="أنوار الصباح للسياحة والأسفار – الجلفة" width="720" height="259">
+    </picture>
+  </header>
+
+  <div class="bar" id="bar">
+    <button class="back" id="back" type="button" aria-label="رجوع">→</button>
+    <div class="prog" role="progressbar" aria-valuemin="0" aria-valuemax="8"><i id="progFill"></i></div>
+    <div class="count" id="count"></div>
+  </div>
+
+  <main class="stage" id="stage">
+    <!-- 0: start -->
+    <section class="screen on" data-i="0">
+      <div class="hero">
+        <span class="tag">التسجيل الأولي</span>
+        <h1>عمرة رمضان <span class="yr">2027</span></h1>
+        <p class="lead">سجّل في دقيقة، بلا ما تخلّص والو.<br>نتصلو بيك كي تخرج الأسعار.</p>
+        <button class="btn" type="button" id="startBtn">سجّل الآن</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="foot">أنوار الصباح للسياحة والأسفار – الجلفة</div>
+</div>
+
+<script>
+/* ===== Google Form config (filled from the pre-filled link) ===== */
+const FORM = {
+  action: "https://docs.google.com/forms/d/e/1FAIpQLSdU8QWDKZzK93Y4wZQ0H_oMA4qaHK-t7hYW-dEuzxFBZKbE3Q/formResponse",
+  entry: {
+    name:     "entry.1156831500",
+    phone:    "entry.1425258066",
+    place:    "entry.872337767",
+    program:  "entry.999341905",
+    hotel:    "entry.226338813",
+    people:   "entry.99664444",
+    passport: "entry.21866837",
+    source:   "entry.1245497578"
+  }
+};
+/* Values below must match the form's choice text exactly. */
+const Q = [
+  {k:"name", type:"text", req:true, title:"الاسم واللقب", ph:"مثال: محمد بن علي", auto:"name"},
+  {k:"phone", type:"tel", req:true, title:"رقم الهاتف (واتساب)", hint:"نتصلو بيك على هاذ الرقم.", ph:"0XXXXXXXXX"},
+  {k:"place", type:"text", req:false, title:"الولاية والبلدية", hint:"اختياري", ph:"مثال: الجلفة – عين وسارة"},
+  {k:"program", type:"one", req:true, title:"البرنامج اللي يعجبك", opts:[
+    "أسبوع في شعبان + أسبوع في رمضان","15 يوم الأولى من رمضان","15 يوم الأخيرة من رمضان",
+    "21 يوم","شهر رمضان كامل","أكثر"]},
+  {k:"hotel", type:"one", req:false, title:"الفندق اللي يعجبك في مكة", hint:"اختياري",
+    opts:["إنفينيتي","ريان الجوار","صلاح أجياد","جادة أجياد","العنوان"]},
+  {k:"people", type:"one", req:true, grid:true, title:"شحال من شخص معاك (بما\u00A0فيهم\u00A0أنت)؟",
+    opts:["1","2","3","4","5","6","أكثر من 6"]},
+  {k:"passport", type:"one", req:true, title:"جواز السفر تاعك", opts:["صالح","لا بد أن نجددو","ما عنديش جوازات السفر"]},
+  {k:"source", type:"one", req:true, title:"كيفاش عرفتونا؟", opts:["فيسبوك","إنستغرام","تيك توك","واحد من العائلة أو الأصدقاء","اعتمرت معاكم قبل","مقر الوكالة"]}
+];
+const N = Q.length;
+const A = {};
+let cur = 0, sending = false;
+const $ = s => document.querySelector(s);
+const stage = $("#stage");
+
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function build(){
+  Q.forEach((q,i) => {
+    const s = document.createElement("section");
+    s.className = "screen"; s.dataset.i = i+1;
+    let h = `<h2 id="h${i}">${esc(q.title)}</h2>` + (q.hint ? `<p class="hint">${esc(q.hint)}</p>` : `<div style="height:12px"></div>`);
+    if (q.type==="text" || q.type==="tel"){
+      const tel = q.type==="tel";
+      h += `<input id="in_${q.k}" type="${tel?"tel":"text"}" ${tel?'inputmode="tel" autocomplete="tel" maxlength="22"':`autocomplete="${q.auto||"off"}" maxlength="80"`}
+              placeholder="${esc(q.ph)}" aria-labelledby="h${i}" enterkeyhint="next">
+            <div class="err" id="err_${q.k}" role="alert"></div>
+            <button class="btn" type="button" data-next="${q.k}">التالي ←</button>`;
+      if(!q.req) h += `<button class="skip" type="button" data-skip="${q.k}">تخطّى</button>`;
+    } else {
+      const multi = q.type==="multi";
+      h += `<div class="opts${q.grid?" two":""}" role="${multi?"group":"radiogroup"}" aria-labelledby="h${i}">` +
+        q.opts.map((o,j) => `<button type="button" class="opt${multi?" multi":""}${q.grid && j===q.opts.length-1 && q.opts.length%2?" wide":""}"
+          role="${multi?"checkbox":"radio"}" aria-checked="false" data-k="${q.k}" data-v="${esc(o)}"><span class="mk"></span><span class="txt">${esc(o)}</span></button>`).join("") +
+        `</div>`;
+      if (multi) h += `<button class="btn" type="button" data-next="${q.k}">التالي ←</button>`;
+      else if (!q.req) h += `<button class="skip" type="button" data-skip="${q.k}">تخطّى</button>`;
+      if (i===N-1) h += `<div class="err" id="err_send" role="alert"></div><div class="sending" id="sending">راهو يتبعث التسجيل<span class="spin"></span></div>`;
+    }
+    s.innerHTML = h;
+    stage.appendChild(s);
+  });
+  const d = document.createElement("section");
+  d.className = "screen"; d.dataset.i = N+1;
+  d.innerHTML = `<div class="done">
+      <div class="ok">✅</div>
+      <h2>تسجّلت</h2>
+      <p class="lead">بارك الله فيك.<br>نتصلو بيك كي تخرج الأسعار.</p>
+      <a class="btn" id="shareBtn" target="_blank" rel="noopener">ابعث الرابط لعائلتك</a>
+      <a class="btn wa" href="https://wa.me/213770707697" target="_blank" rel="noopener">لأي سؤال: واتساب</a>
+    </div>`;
+  stage.appendChild(d);
+  const link = location.origin + location.pathname;
+  $("#shareBtn").href = "https://wa.me/?text=" + encodeURIComponent(
+    "سجّل في عمرة رمضان 2027 مع وكالة أنوار الصباح – الجلفة. التسجيل الأولي في دقيقة وبلا ما تخلّص والو:\n" + link);
+}
+
+function show(i, backwards){
+  const prev = stage.querySelector(".screen.on");
+  if (prev) prev.classList.remove("on","back-anim");
+  const s = stage.querySelector(`.screen[data-i="${i}"]`);
+  s.classList.toggle("back-anim", !!backwards);
+  s.classList.add("on");
+  cur = i;
+  const inQ = i>=1 && i<=N;
+  $("#bar").classList.toggle("on", inQ);
+  $("#progFill").style.width = (inQ ? (i-1)/N*100 : 0) + "%";
+  $("#count").textContent = inQ ? `${i}/${N}` : "";
+  window.scrollTo(0,0);
+  const inp = s.querySelector("input");
+  if (inp) setTimeout(()=>inp.focus({preventScroll:true}), 340);
+  if (inQ) try{ history.replaceState(null,"","#"); }catch(e){}
+}
+const next = () => cur < N ? show(cur+1) : submit();
+
+function normPhone(v){
+  v = v.replace(/[\s\-.()]/g,"").replace(/[٠-٩]/g, d => "٠١٢٣٤٥٦٧٨٩".indexOf(d));
+  if (v.startsWith("+213")) v = "0"+v.slice(4);
+  else if (v.startsWith("00213")) v = "0"+v.slice(5);
+  else if (/^213[5-7]\d{8}$/.test(v)) v = "0"+v.slice(3);
+  return v;
+}
+function validate(k){
+  const inp = $("#in_"+k), err = $("#err_"+k), raw = inp.value.trim();
+  let msg = "";
+  if (k==="name"){
+    if (raw.length < 3) msg = "اكتب الاسم واللقب من فضلك.";
+  } else if (k==="phone"){
+    const v = normPhone(raw);
+    if (!raw) msg = "اكتب رقم الهاتف من فضلك.";
+    else if (!/^0[5-7][0-9]{8}$/.test(v)) msg = "الرقم ماشي صحيح. لازم 10 أرقام ويبدا بـ 05 ولا 06 ولا 07، مثال: 0770707697";
+    else inp.value = v;
+  }
+  err.textContent = msg; inp.classList.toggle("bad", !!msg);
+  if (!msg) A[k] = k==="phone" ? normPhone(raw) : raw;
+  return !msg;
+}
+
+document.addEventListener("click", e => {
+  const t = e.target.closest("button");
+  if (!t || sending) return;
+  if (t.id==="startBtn") return show(1);
+  if (t.id==="back") return cur>1 ? show(cur-1,true) : show(0,true);
+  if (t.dataset.next){
+    const k = t.dataset.next;
+    if ($("#in_"+k) && !validate(k)) return;
+    return next();
+  }
+  if (t.dataset.skip){ const k=t.dataset.skip, inp=$("#in_"+k);
+    if (inp){ inp.value=""; $("#err_"+k).textContent=""; }
+    else t.closest(".screen").querySelectorAll(".opt").forEach(b=>{b.classList.remove("sel");b.setAttribute("aria-checked","false");});
+    A[k]=""; return next(); }
+  if (t.classList.contains("opt")){
+    const k = t.dataset.k, v = t.dataset.v, q = Q.find(x=>x.k===k), box = t.parentNode;
+    if (q.type==="multi"){
+      let arr = A.hotel;
+      if (arr.includes(v)) arr = arr.filter(x=>x!==v);
+      else if (v===q.exclusive) arr = [v];
+      else arr = arr.filter(x=>x!==q.exclusive).concat(v);
+      A.hotel = arr;
+      box.querySelectorAll(".opt").forEach(b => { const on = arr.includes(b.dataset.v); b.classList.toggle("sel",on); b.setAttribute("aria-checked",on); });
+    } else {
+      A[k] = v;
+      box.querySelectorAll(".opt").forEach(b => { const on = b===t; b.classList.toggle("sel",on); b.setAttribute("aria-checked",on); });
+      setTimeout(next, 260);
+    }
+  }
+});
+document.addEventListener("keydown", e => {
+  if (e.key==="Enter" && e.target.tagName==="INPUT"){
+    e.preventDefault();
+    e.target.closest(".screen").querySelector("[data-next]").click();
+  }
+});
+document.addEventListener("input", e => {
+  if (e.target.id==="in_phone" && e.target.classList.contains("bad")) { e.target.classList.remove("bad"); $("#err_phone").textContent=""; }
+});
+
+async function submit(){
+  if (sending) return;
+  sending = true;
+  const err = $("#err_send"), sp = $("#sending");
+  err.textContent = ""; sp.classList.add("on");
+  const fd = new FormData(), E = FORM.entry;
+  fd.append(E.name, A.name || "");
+  fd.append(E.phone, A.phone || "");
+  if (A.place) fd.append(E.place, A.place);
+  fd.append(E.program, A.program || "");
+  if (A.hotel) fd.append(E.hotel, A.hotel);
+  fd.append(E.people, A.people || "");
+  fd.append(E.passport, A.passport || "");
+  fd.append(E.source, A.source || "");
+  try{
+    await fetch(FORM.action, {method:"POST", mode:"no-cors", body:fd});
+    sp.classList.remove("on");
+    $("#progFill").style.width = "100%";
+    show(N+1);
+  }catch(x){
+    sp.classList.remove("on");
+    err.textContent = "ما تبعثش التسجيل، شوف الأنترنت وعاود اضغط على اختيارك.";
+  }finally{ sending = false; }
+}
+
+build();
+if ("serviceWorker" in navigator) window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(()=>{}));
+</script>
+</body>
+</html>
