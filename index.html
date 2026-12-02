@@ -176,7 +176,7 @@ const FORM = {
 const Q = [
   {k:"name", type:"text", req:true, title:"الاسم واللقب", ph:"مثال: محمد بن علي", auto:"name"},
   {k:"phone", type:"tel", req:true, title:"رقم الهاتف (واتساب)", hint:"نتصلو بيك على هاذ الرقم.", ph:"0XXXXXXXXX"},
-  {k:"place", type:"text", req:false, title:"الولاية والبلدية", hint:"اختياري", ph:"مثال: الجلفة – عين وسارة"},
+  {k:"place", type:"text", req:true, title:"الولاية والبلدية", ph:"مثال: الجلفة – عين وسارة"},
   {k:"program", type:"one", req:true, title:"البرنامج اللي يعجبك", opts:[
     "أسبوع في شعبان + أسبوع في رمضان","15 يوم الأولى من رمضان","15 يوم الأخيرة من رمضان",
     "21 يوم","شهر رمضان كامل","أكثر"]},
@@ -265,6 +265,8 @@ function validate(k){
   let msg = "";
   if (k==="name"){
     if (raw.length < 3) msg = "اكتب الاسم واللقب من فضلك.";
+  } else if (k==="place"){
+    if (raw.length < 2) msg = "اكتب الولاية والبلدية من فضلك.";
   } else if (k==="phone"){
     const v = normPhone(raw);
     if (!raw) msg = "اكتب رقم الهاتف من فضلك.";
